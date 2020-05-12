@@ -22,7 +22,7 @@ Impostazioni > Applicazioni > [Applicazione scelta] > Installa app sconosciute >
 ```
 
 ### **Funzionamento**
-Avviata l'applicazione è necessario effettuare il login o la registrazione al sistema specificando nome utente e email.\
+Avviata l'applicazione è necessario effettuare il login o la registrazione al sistema specificando un username non ancora in uso e un indirizzo email.\
 Nella schermata principale sono visualizzati i messaggi indirizzati al proprio account, ordinabili per data di ricezione o priorità. Cliccando su un messaggio è possibile visualizzarne i dettagli ed eliminarlo attraverso il tasto apposito.\
 È inoltre possibile filtrare la lista per priorità o per messaggi singoli/di gruppo.
 
@@ -45,7 +45,7 @@ L'applicazione ha un'interfaccia a terminale, è eseguibile attraverso il comand
 ```
 java -jar SmartMessaging.jar <-f|-s>
 ```
-Per eseguire il programma è necessario specificare una sola opzione tra -f (file) o -s (stringa). L'argomento dell'opzione stringa rappresenta il testo che verrà utilizzato come input dall'applicazione. L'argomento file deve contenere un path assoluto o relativo a un file contenente il testo da utilizzare come input (o il nome del file stesso se questo si trova nella stessa cartella del *.jar*).
+Per eseguire il programma è necessario specificare una sola opzione tra -f (file) o -s (stringa). L'argomento dell'opzione stringa rappresenta il testo che verrà utilizzato come input dall'applicazione. L'argomento file deve contenere un path assoluto o relativo di un file contenente il testo da utilizzare come input (o il nome del file stesso se questo si trova nella stessa cartella del *.jar*).
 
 #### Comandi
 ```

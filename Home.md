@@ -4,11 +4,11 @@ Cosa fa e perché vorresti usarlo...
 
 ## Index
 
-* [Installazione](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Requisiti)
+* [Installazione](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Installazione)
   * [Requisiti]()
   * [App Android]()
   * [Programma PC]()
-* [Linguaggio](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Grammatica)
+* [Linguaggio](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio)
   * [Priorità]()
   * [Messaggio]()
   * [Invia]()

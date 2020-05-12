@@ -3,11 +3,13 @@ Cosa fa e perché vorresti usarlo...
 
 
 ## Indice
-
 * [Installazione](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Installazione)
-  * [Requisiti]()
-  * [App Android]()
-  * [Programma PC]()
+  * [App Android](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Installazione#app-android)
+    * [Requisiti](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Installazione#requisiti)
+    * [Funzionamento](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Installazione#funzionamento)
+  * [Programma PC](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Installazione#programma-pc)
+    * [Requisiti](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Installazione#requisiti)
+    * [Funzionamento](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Installazione#funzionamento)
 * [Linguaggio](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio)
   * [Priorità]()
   * [Messaggio]()

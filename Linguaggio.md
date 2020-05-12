@@ -98,7 +98,7 @@ Quando si vuole scrivere un nuovo messaggio bisogna stare attenti ad alcuni pass
 
 `Img "https://www.bfpr.it/writable/products/images-v2/184.jpg"`
 
-`Formattazione "uppercase"`
+`Formattazione "all caps"`
 
 `Invia`
 

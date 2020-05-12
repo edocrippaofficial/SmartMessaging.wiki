@@ -2,7 +2,7 @@
 Cosa fa e perché vorresti usarlo...
 
 
-## Index
+## Indice
 
 * [Installazione](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Installazione)
   * [Requisiti]()

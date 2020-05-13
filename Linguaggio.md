@@ -1,14 +1,18 @@
 # **Grammatica: Comandi**
-Quando si vuole scrivere un nuovo messaggio bisogna stare attenti ad alcuni passaggi, così che la grammatica non dia errori.
+Questa sezione descrive come bisogna utilizzare la grammatica e quali problemi potrebbe dare se usata non correttamente.
 
-## **1)Priorità:**
+## 1)Priorità
+
 **Cosa fa:** Da una priorità al messaggio a seconda del numero la notifica avrà un colore diverso. La priorità va da 1 a 5.
 
-**Come si usa:** Bisogna scrivere la parola chiave Priorità seguita da un numero che indica l’effettiva priorità del messaggio (priorità diversa colore divevrsi).
+**Come si usa:** Bisogna scrivere la parola chiave Priorità seguita da un numero che indica l’effettiva priorità del messaggio (priorità diversa colore diversi).
 
 **Esempio:** Priorità 3
 
-## **2)Messaggio a:**
+## 2)Messaggio
+In questo capitolo verranno descritte tutte le funzionalità che può avere un messaggio.
+
+### Messaggio a:
 
 **Cosa fa:** Serve per inizializzare i destinatari del messaggio che verrà scritto poi.
 
@@ -16,7 +20,7 @@ Quando si vuole scrivere un nuovo messaggio bisogna stare attenti ad alcuni pass
 
 **Esempio:** Messaggio a “Nome Destinatario” :
 
-## **3)Titolo:**
+### Titolo:
 
 **Cosa fa:** Serve per dare un titolo al messaggio.
 
@@ -24,7 +28,7 @@ Quando si vuole scrivere un nuovo messaggio bisogna stare attenti ad alcuni pass
 
 **Esempio:** Titolo “Titolo messaggio”
 
-## **4)Corpo:**
+### Corpo:
 
 **Cosa fa:** Serve per scrivere il corpo del messaggio.
 
@@ -32,7 +36,7 @@ Quando si vuole scrivere un nuovo messaggio bisogna stare attenti ad alcuni pass
 
 **Esempio:** Corpo “Qui scrivo il corpo del mesaggio”
 
-## **5)Img:**
+### Img:
 
 **Cosa fa:** Serve per aggiungere al messaggio un’immagine.
 
@@ -40,7 +44,7 @@ Quando si vuole scrivere un nuovo messaggio bisogna stare attenti ad alcuni pass
 
 **Esempio:** Img “url dell’immagine che si desidera”
 
-## **6)CC:**
+### CC:
 
 **Cosa fa:** Si utlizza nei messaggi di gruppo, da errore invece se il destinatario è singolo.
 
@@ -48,7 +52,7 @@ Quando si vuole scrivere un nuovo messaggio bisogna stare attenti ad alcuni pass
 
 **Esempio:** CC
 
-## **7)Formattazione:**
+### Formattazione:
 
 **Cosa fa:** Serve per cambiare la formattazione del messaggio.Ci sono diversi tipi di formattazione: può essere tutto maiuscolo “ALL CAPS” , maiuscole dopo i due punti “CAPITALIZATION”, tutto minuscolo “LOWERCASE”, nel caso in cui non venga specificata il testo rimarrà così come è.
 
@@ -56,7 +60,7 @@ Quando si vuole scrivere un nuovo messaggio bisogna stare attenti ad alcuni pass
 
 **Esempio:** Formattazione "formattazione desiderata"
 
-## **8)Invia:**
+## 3)Invia:
 
 **Cosa fa:** Invia i messaggi.
 
@@ -65,7 +69,7 @@ Quando si vuole scrivere un nuovo messaggio bisogna stare attenti ad alcuni pass
 **Esempio:** Invia
 
 
-## **9)Stats:**
+## 4)Stats:
 
 **Cosa fa:** Mostra le statistiche di uno o tutti gli utenti.
 
@@ -73,7 +77,7 @@ Quando si vuole scrivere un nuovo messaggio bisogna stare attenti ad alcuni pass
 
 **Esempio:** Stats “nome utente”
 
-## **10)Exit:**
+## 5)Exit:
 
 **Cosa fa:** Conclude la ricerca di messaggi da parte del programma.
 

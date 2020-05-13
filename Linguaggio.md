@@ -1,10 +1,9 @@
-Prova Wiki <3
-
 # **Grammatica: Comandi**
+***
 Quando si vuole scrivere un nuovo messaggio bisogna stare attenti ad alcuni passaggi, così che la grammatica non dia errori.
 
 ## **1)Priorità:**
-
+***
 **Cosa fa:** Da una priorità al messaggio a seconda del numero la notifica avrà un colore diverso. La priorità va da 1 a 5.
 
 **Come si usa:** Bisogna scrivere la parola chiave Priorità seguita da un numero che indica l’effettiva priorità del messaggio (priorità diversa colore divevrsi).

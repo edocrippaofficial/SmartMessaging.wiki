@@ -18,3 +18,6 @@ Cosa fa e perché vorresti usarlo...
   * [Exit]()
   * [Commenti]()
 * [Errori](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Errori)
+  * [Errori in compilazione](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Errori#errori-in-compilazione)
+  * [Errori a runtime](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Errori#errori-a-runtime)
+  * [Warnings](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Errori#warnings)

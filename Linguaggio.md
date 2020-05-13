@@ -7,7 +7,7 @@ Questa sezione descrive come bisogna utilizzare la grammatica e quali problemi p
 
 **Come si usa:** Bisogna scrivere la parola chiave Priorità seguita da un numero che indica l’effettiva priorità del messaggio (priorità diversa colore diversi).
 
-**Esempio:** Priorità 3
+**Esempio:** `Priorità 3`
 
 ## 2)Messaggio
 In questo capitolo verranno descritte tutte le funzionalità che può avere un messaggio.
@@ -18,7 +18,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Come si usa:** Bisogna scrivere la parola chiave “Mesaggio a” seguito dal nome del o dei destinatari, seguiti poi dai due punti. Se i destinatari non esistono o hanno disinstallato l’app ci sarà un errore.
 
-**Esempio:** Messaggio a “Nome Destinatario” :
+**Esempio:** `Messaggio a “Nome Destinatario” :`
 
 ### Titolo:
 
@@ -26,7 +26,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Come si usa:** Bisogna scrivere la parola chiave “Titolo” seguito dal titolo, tra virgolette, del messaggio, se non verrà scritto verrà dato errore poiché questo campo è obbligatorio.
 
-**Esempio:** Titolo “Titolo messaggio”
+**Esempio:** `Titolo “Titolo messaggio”`
 
 ### Corpo:
 
@@ -34,7 +34,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Come si usa:** Bisogna scrivere la parola chiave “Corpo” seguito dal corpo del messaggio, tra virgolette, se non verrà scritto verrà dato errore poiché questo campo è obbligatorio.
 
-**Esempio:** Corpo “Qui scrivo il corpo del mesaggio”
+**Esempio:** `Corpo “Qui scrivo il corpo del mesaggio”`
 
 ### Img:
 
@@ -42,7 +42,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Come si usa:** Bisogna scrivere la parola chiave “Img” seguito dall’url dell’immagine tra virgolette. Questo deve essere scritto dopo il corpo del messaggio.
 
-**Esempio:** Img “url dell’immagine che si desidera”
+**Esempio:** `Img “url dell’immagine che si desidera”`
 
 ### CC:
 
@@ -50,7 +50,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Come si usa:** Basta scrivere CC dopo il corpo del messaggio.
 
-**Esempio:** CC
+**Esempio:** `CC`
 
 ### Formattazione:
 
@@ -58,7 +58,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Come si usa:** Bisogna scrivere la parola chiave “Formattazione” seguito ddal tipo di formattazione desiderata. Questo deve essere scritto dopo il corpo del messaggio.
 
-**Esempio:** Formattazione "formattazione desiderata"
+**Esempio:** `Formattazione "formattazione desiderata"`
 
 ## 3)Invia
 
@@ -66,7 +66,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Come si usa:** Bisogna scrivere la parola chiave “Invia”. Questo deve essere scritto dopo le opzioni del messaggio(Img, CC, Formattazione).
 
-**Esempio:** Invia
+**Esempio:** `Invia`
 
 
 ## 4)Stats
@@ -75,7 +75,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Come si usa:** Bisogna scrivere la parola chiave “Stats”seguita dal nome di un utente si usa per vedere tutte le statistiche di esso; se non si aggiunge nessun nome sarranno stampate le statistiche relative a tutti gli utenti.
 
-**Esempio:** Stats “nome utente”
+**Esempio:** `Stats “nome utente”`
 
 ## 5)Exit
 
@@ -83,7 +83,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Come si usa:** Bisogna scrivere la parola chiave “Exit”. Questo deve essere scritto dopo aver scritto e concluso tutti i messaggi.
 
-**Esempio:** Exit
+**Esempio:** `Exit`
 ***
 ## Esempio
 

@@ -60,7 +60,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Esempio:** Formattazione "formattazione desiderata"
 
-## 3)Invia:
+## 3)Invia
 
 **Cosa fa:** Invia i messaggi.
 
@@ -69,7 +69,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 **Esempio:** Invia
 
 
-## 4)Stats:
+## 4)Stats
 
 **Cosa fa:** Mostra le statistiche di uno o tutti gli utenti.
 
@@ -77,7 +77,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Esempio:** Stats “nome utente”
 
-## 5)Exit:
+## 5)Exit
 
 **Cosa fa:** Conclude la ricerca di messaggi da parte del programma.
 

@@ -12,7 +12,7 @@
   * [Invia](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio#Invia)
   * [Stats](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio#Stats)
   * [Exit](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio#Exit)
-  * [Commenti]()
+  * [Commenti](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio#Commenti)
 * [Errori](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Errori)
   * [Errori in compilazione](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Errori#errori-in-compilazione)
   * [Errori a runtime](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Errori#errori-a-runtime)

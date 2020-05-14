@@ -7,7 +7,7 @@
     * [Requisiti](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Installazione#requisiti-1)
     * [Funzionamento](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Installazione#funzionamento-1)
 * [Linguaggio](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio)
-  * [Priorità]()
+  * [Priorità](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio#Priorità)
   * [Messaggio]()
   * [Invia]()
   * [Stats]()

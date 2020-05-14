@@ -1,7 +1,7 @@
 # **Grammatica: Comandi**
 Questa sezione descrive come bisogna utilizzare la grammatica e quali problemi potrebbe dare se usata non correttamente.
 
-## 1)Priorità
+## Priorità
 
 **Cosa fa:** Da una priorità al messaggio a seconda del numero la notifica avrà un colore diverso. La priorità va da 1 a 5.
 
@@ -9,7 +9,7 @@ Questa sezione descrive come bisogna utilizzare la grammatica e quali problemi p
 
 **Esempio:** `Priorità 3`
 
-## 2)Messaggio
+## Messaggio
 In questo capitolo verranno descritte tutte le funzionalità che può avere un messaggio.
 
 ### Messaggio a:
@@ -60,7 +60,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Esempio:** `Formattazione "formattazione desiderata"`
 
-## 3)Invia
+## Invia
 
 **Cosa fa:** Invia i messaggi.
 
@@ -69,7 +69,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 **Esempio:** `Invia`
 
 
-## 4)Stats
+## Stats
 
 **Cosa fa:** Mostra le statistiche di uno o tutti gli utenti.
 
@@ -77,7 +77,7 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 
 **Esempio:** `Stats “nome utente”`
 
-## 5)Exit
+## Exit
 
 **Cosa fa:** Conclude la ricerca di messaggi da parte del programma.
 

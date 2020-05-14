@@ -84,6 +84,16 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 **Come si usa:** Bisogna scrivere la parola chiave “Exit”. Questo deve essere scritto dopo aver scritto e concluso tutti i messaggi.
 
 **Esempio:** `Exit`
+
+## Commenti
+
+**Cosa fa:** Permette di scrivere dei commenti.
+
+**Come si usa:** Prima di aggiungono le doppie sbarra, poi qualsiasi parola scritta dopo di esse sarà interpretata dal linguaggio come commento.
+
+**Esempio:** `// commento di prova`
+
+
 ***
 ## Esempio
 
@@ -100,6 +110,8 @@ In questo capitolo verranno descritte tutte le funzionalità che può avere un m
 `Img "https://www.bfpr.it/writable/products/images-v2/184.jpg"`
 
 `Formattazione "all caps"`
+
+`//messaggio per Edoardo in CAPS`
 
 `Invia`
 

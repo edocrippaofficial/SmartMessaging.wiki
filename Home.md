@@ -19,7 +19,6 @@ Cosa fa e perché vorresti usarlo...
     * [Img](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio#Img)
     * [CC](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio#CC)
     * [Formattazione](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio#Formattazione)
-
   * [Invia](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio#Invia)
   * [Stats](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio#Stats)
   * [Exit](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Linguaggio#Exit)

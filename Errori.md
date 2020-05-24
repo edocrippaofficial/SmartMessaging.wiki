@@ -1,5 +1,3 @@
-# **Errori**
-
 ## **Errori in compilazione**
 Questi tipi di errore che involgono la grammatica del programma non permettono la compilazione, quindi nessun messaggio sarà inviato se esiste uno solo di questi errori. 
 

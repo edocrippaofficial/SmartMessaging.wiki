@@ -1,122 +1,144 @@
-# **Grammatica: Comandi**
-Questa sezione descrive come bisogna utilizzare la grammatica e quali problemi potrebbe dare se usata non correttamente.
-
 ## Priorità
 
-**Cosa fa:** Da una priorità al messaggio a seconda del numero la notifica avrà un colore diverso. La priorità va da 1 a 5.
+**Uso:**  
+```Priorità [1,2,3,4,5]```
 
-**Come si usa:** Bisogna scrivere la parola chiave Priorità seguita da un numero che indica l’effettiva priorità del messaggio (priorità diversa colore diversi).
+**Definizione:**  
+Assegna una priorità ai messaggi successivi al comando a seconda del valore. Dopo che viene impostata vale per tutti i messaggi seguenti finché non viene cambiata di nuovo. La priorità di default, se non viene impostata, è 1.  
+La notifica sui dispositivi avrà un colore diverso che va dal giallo al rosso a seconda della priorità.  
+La priorità va da 1 a 5.
 
-**Esempio:** `Priorità 3`
+
 
 ## Messaggio
-In questo capitolo verranno descritte tutte le funzionalità che può avere un messaggio.
+La sintassi per generare un nuovo messaggio completo è la seguente:  
+```
+Messaggio a "destinatario1" "destinatario2" :
+Titolo "titolo"
+Corpo "corpo"
+Img "url_immagine"
+CC
+Formattazione "formattazione"
+
+```
+Di questi comandi, solo titolo e corpo sono obbligatori.  
+In ogni caso, anche i comandi opzionali devono essere inseriti in quest'ordine.
+
 
 ### Messaggio a:
 
-**Cosa fa:** Serve per inizializzare i destinatari del messaggio che verrà scritto poi.
+**Uso:**  
+```Messaggio a "destinatario1" "destinatario2" :```
 
-**Come si usa:** Bisogna scrivere la parola chiave “Mesaggio a” seguito dal nome del o dei destinatari, seguiti poi dai due punti. Se i destinatari non esistono o hanno disinstallato l’app ci sarà un errore.
+**Definizione:**  
+Inizializza un nuovo messaggio nel sistema, e salva il destinatario (o i destinatari). Questi devono essere inseriti tra virgolette, e dopo l'ultimo deve essere inserito il carattere dei due punti.
 
-**Esempio:** `Messaggio a “Nome Destinatario” :`
+Se i destinatari non esistono ci sarà un errore.  
+Se i destinatari hanno disinstallato l’app ci sarà un warning.  
+Controllare la sezione Errori per avere i dettagli.
+
 
 ### Titolo:
 
-**Cosa fa:** Serve per dare un titolo al messaggio.
+**Uso:**  
+```Titolo "titolo"```
 
-**Come si usa:** Bisogna scrivere la parola chiave “Titolo” seguito dal titolo, tra virgolette, del messaggio, se non verrà scritto verrà dato errore poiché questo campo è obbligatorio.
+**Definizione:**  
+Serve per dare un titolo al messaggio. Quest'ultimo deve essere scritto tra virgolette.  
+Questo campo è obbligatorio.
 
-**Esempio:** `Titolo “Titolo messaggio”`
 
 ### Corpo:
 
-**Cosa fa:** Serve per scrivere il corpo del messaggio.
+**Uso:**  
+```Corpo "corpo"```
 
-**Come si usa:** Bisogna scrivere la parola chiave “Corpo” seguito dal corpo del messaggio, tra virgolette, se non verrà scritto verrà dato errore poiché questo campo è obbligatorio.
-
-**Esempio:** `Corpo “Qui scrivo il corpo del mesaggio”`
+**Definizione:**  
+Serve per scrivere il corpo del messaggio. Quest'ultimo deve essere scritto tra virgolette.  
+Questo campo è obbligatorio.
 
 ### Img:
 
-**Cosa fa:** Serve per aggiungere al messaggio un’immagine.
+**Uso:**  
+```Img "url_immagine"```
 
-**Come si usa:** Bisogna scrivere la parola chiave “Img” seguito dall’url dell’immagine tra virgolette. Questo deve essere scritto dopo il corpo del messaggio.
-
-**Esempio:** `Img “url dell’immagine che si desidera”`
+**Definizione:** Serve per aggiungere al messaggio un’immagine. Deve essere passato, tra virgolette, l'url ben formato di qualsiasi immagine in fomrato *jpg* o *png*.  
+Questo campo è opzionale.
 
 ### CC:
 
-**Cosa fa:** Si utlizza nei messaggi di gruppo, da errore invece se il destinatario è singolo.
+**Uso:**  
+```CC```
 
-**Come si usa:** Basta scrivere CC dopo il corpo del messaggio.
-
-**Esempio:** `CC`
+**Definizione:** La parola chiave CC si può usare solo nei messaggi di gruppo, e serve ad indicare ai destinatari i nomi degli altri. Se CC non è impostato, ogni destinatario non saprà a chi altri è arrivato il messaggio.  
+Questa funzionalità non può essere usata per un messaggio a singolo destinatario, e in caso darà un errore in compilazione.  
+Questo campo è opzionale.
 
 ### Formattazione:
 
-**Cosa fa:** Serve per cambiare la formattazione del messaggio.Ci sono diversi tipi di formattazione: può essere tutto maiuscolo “ALL CAPS” , maiuscole dopo i due punti “CAPITALIZATION”, tutto minuscolo “LOWERCASE”, nel caso in cui non venga specificata il testo rimarrà così come è.
+**Uso:**  
+```Formattazione "formattazione"```
 
-**Come si usa:** Bisogna scrivere la parola chiave “Formattazione” seguito ddal tipo di formattazione desiderata. Questo deve essere scritto dopo il corpo del messaggio.
+**Definizione:** Serve per cambiare la formattazione del messaggio prima di inviarlo.  Ci sono diversi tipi di formattazione:
 
-**Esempio:** `Formattazione "formattazione desiderata"`
+    "ALL CAPS": tutto maiuscolo
+    "CAPITALIZATION": maiuscole dopo i due punti
+    "LOWERCASE: tutto minuscolo
+
+Questo campo è opzionale.
 
 ## Invia
 
-**Cosa fa:** Invia i messaggi.
+**Uso:**  
+```Invia```
 
-**Come si usa:** Bisogna scrivere la parola chiave “Invia”. Questo deve essere scritto dopo le opzioni del messaggio(Img, CC, Formattazione).
-
-**Esempio:** `Invia`
-
+**Definizione:** Invia i messaggi precedentemente inizializzati. Ad ogni messaggio viene assegnato un ID, e in fase di invio viene segnalato quale messaggio è stato inviato e quale è stato cancellato per un errore di Runtime.  
+Se non viene eseguito questo comando i messaggi già creati non verranno inviati.  
+I messaggi inviati in seguito a questo comando verranno cancellati dalla memoria del sistema.
 
 ## Stats
 
-**Cosa fa:** Mostra le statistiche di uno o tutti gli utenti.
+**Uso:**  
+```
+Stats
+Stats "utente"
+```
 
-**Come si usa:** Bisogna scrivere la parola chiave “Stats”seguita dal nome di un utente si usa per vedere tutte le statistiche di esso; se non si aggiunge nessun nome sarranno stampate le statistiche relative a tutti gli utenti.
-
-**Esempio:** `Stats “nome utente”`
+**Definizione:** Mostra le statistiche di un utente, se specificato. Altrimenti vengono mostrate le statistiche di tutti gli utenti registrati nel sistema
 
 ## Exit
 
-**Cosa fa:** Conclude la ricerca di messaggi da parte del programma.
+**Uso:**  
+```Exit```
 
-**Come si usa:** Bisogna scrivere la parola chiave “Exit”. Questo deve essere scritto dopo aver scritto e concluso tutti i messaggi.
-
-**Esempio:** `Exit`
+**Definizione:** Comando finale obbligatorio del file di input. Quando viene eseguito, termina il programma.  
+Qualsiasi comando scritto dopo il comando di Exit verrà ignorato.
 
 ## Commenti
 
-**Cosa fa:** Permette di scrivere dei commenti.
+**Uso:**  
+```// Commento```
 
-**Come si usa:** Prima di aggiungono le doppie sbarra, poi qualsiasi parola scritta dopo di esse sarà interpretata dal linguaggio come commento.
-
-**Esempio:** `// commento di prova`
+**Definizione:** Per ogni riga del file di input, ogni carattere dopo le doppie sbarre sarà interpretato dal linguaggio come commento.
 
 
 ***
 ## Esempio
+```
+Priorità 5
 
-`Priorità 5`
+Messaggio a "Edoardo" "Simone" :
+Titolo "Messaggio di gruppo con immagine"
+Corpo "Testo del messaggio"
+CC
+Img "https://www.bfpr.it/writable/products/images-v2/184.jpg"
+Formattazione "all caps"
 
-`Messaggio a "Edoardo" :`
+Invia
 
-`Titolo "Messaggio singolo con immagine"`
+Stats "Andrea"
 
-`Corpo "Boh userò sempre la pizzetta come immagine"`
-
-`CC -> errore`
-
-`Img "https://www.bfpr.it/writable/products/images-v2/184.jpg"`
-
-`Formattazione "all caps"`
-
-`//messaggio per Edoardo in CAPS`
-
-`Invia`
-
-`Stats "Angelo"`
-
-`Exit`
+Exit
+```
 
 ***

@@ -1,6 +1,3 @@
-
-# **Installazione**
-
 ## **App Android**
 
 L'applicazione è installabile attraverso il file *.apk* ([releases](https://github.com/EdoCrippaOfficial/smartmessaging/releases/latest)).

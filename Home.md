@@ -1,5 +1,7 @@
 # SmartMessagiong
-Cosa fa e perché vorresti usarlo...
+Sistema in grado di inviare messaggi da un pc ad un’app Android.  
+I messaggi inviati possono essere spediti a più destinatari, possono contenere url ad immagini e hanno una priorità, che modificherà il colore della notifica a seconda dell’importanzza.  
+Oltre a questo si potrà vedere l’utilizzo dell’app da parte di un determinato utente attraverso la creazione di statistiche. 
 
 
 ## Indice

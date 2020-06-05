@@ -4,9 +4,8 @@
 ```Priorità [1,2,3,4,5]```
 
 **Definizione:**  
-Assegna una priorità ai messaggi successivi al comando a seconda del valore. Dopo che viene impostata vale per tutti i messaggi seguenti finché non viene cambiata di nuovo. La priorità di default, se non viene impostata, è 1.  
-La notifica sui dispositivi avrà un colore diverso che va dal giallo al rosso a seconda della priorità.  
-La priorità va da 1 a 5.
+Assegna una priorità ai messaggi successivi al comando a seconda del valore. Dopo che viene impostata vale per tutti i messaggi seguenti finché non viene cambiata di nuovo. I valori ammessi vanno da 1 a 5, la priorità di default, se non viene impostata, è 1.  
+La notifica sui dispositivi avrà un colore diverso che va dal bianco al rosso al crescere del valore specificato.
 
 
 
@@ -35,7 +34,7 @@ Inizializza un nuovo messaggio nel sistema, e salva il destinatario (o i destina
 
 Se i destinatari non esistono ci sarà un errore.  
 Se i destinatari hanno disinstallato l’app ci sarà un warning.  
-Controllare la sezione Errori per avere i dettagli.
+Consultare la sezione [Errori](https://github.com/EdoCrippaOfficial/smartmessaging/wiki/Errori) per ulteriori dettagli.
 
 
 ### Titolo:
@@ -62,7 +61,7 @@ Questo campo è obbligatorio.
 **Uso:**  
 ```Img "url_immagine"```
 
-**Definizione:** Serve per aggiungere al messaggio un’immagine. Deve essere passato, tra virgolette, l'url ben formato di qualsiasi immagine in fomrato *jpg* o *png*.  
+**Definizione:** Serve per aggiungere al messaggio un’immagine. Deve essere passato, tra virgolette, l'url ben formato di qualsiasi immagine in formato *jpg*, *webp* o *png*.  
 Questo campo è opzionale.
 
 ### CC:
@@ -71,7 +70,7 @@ Questo campo è opzionale.
 ```CC```
 
 **Definizione:** La parola chiave CC si può usare solo nei messaggi di gruppo, e serve ad indicare ai destinatari i nomi degli altri. Se CC non è impostato, ogni destinatario non saprà a chi altri è arrivato il messaggio.  
-Questa funzionalità non può essere usata per un messaggio a singolo destinatario, e in caso darà un errore in compilazione.  
+Questa funzionalità non può essere usata per un messaggio a singolo destinatario, in tal caso verrà sollevato un errore in compilazione.  
 Questo campo è opzionale.
 
 ### Formattazione:
@@ -79,12 +78,14 @@ Questo campo è opzionale.
 **Uso:**  
 ```Formattazione "formattazione"```
 
-**Definizione:** Serve per cambiare la formattazione del messaggio prima di inviarlo.  Ci sono diversi tipi di formattazione:
+**Definizione:** Serve per formattare il corpo del messaggio. Ci sono diversi tipi di formattazione:
 
     "ALL CAPS": tutto maiuscolo
-    "CAPITALIZATION": maiuscole dopo i due punti
+    "CAPITALIZATION": maiuscole dopo i punti
     "LOWERCASE: tutto minuscolo
+    "NONE": testo invariato
 
+Se la formattazzione non è specificata, viene applicato di default il tipo "NONE".
 Questo campo è opzionale.
 
 ## Invia
@@ -104,7 +105,7 @@ Stats
 Stats "utente"
 ```
 
-**Definizione:** Mostra le statistiche di un utente, se specificato. Altrimenti vengono mostrate le statistiche di tutti gli utenti registrati nel sistema
+**Definizione:** Mostra le statistiche di un utente, se specificato. Altrimenti vengono mostrate le statistiche di tutti gli utenti registrati al sistema
 
 ## Exit
 
